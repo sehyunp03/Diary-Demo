@@ -137,3 +137,41 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# Flutter
+.dart_tool/
+build/
+pubspec.lock
+*.iml
+*.ipr
+*.iws
+.flutter-plugins
+.flutter-plugins-dependencies
+local.properties
+.metadata
+
+# Android
+android/.gradle/
+android/gradle-wrapper.jar
+android/captures/
+*.apk
+*.aab
+*.dex
+
+# iOS / macOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+macos/Pods/
+macos/Flutter/ephemeral/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# API 키 등 민감 정보 (저장소에 올리지 않음)
+lib/config/api_keys.dart
